@@ -5538,7 +5538,7 @@
         "pMax": 760.97797
       }
     ],
-    "updated": "2026-12-15T22:52:24.740+00:00",
+    "updated": "2026-12-16T01:46:25.782+00:00",
     "weight": 92.93,
     "restingHR": 50,
     "hrv": 81.0,
@@ -5569,8 +5569,8 @@
     "abdomen": null,
     "vo2max": null,
     "comments": null,
-    "steps": 5912,
-    "floorsClimbed": 14,
+    "steps": 6048,
+    "floorsClimbed": 16,
     "respiration": null,
     "carbohydrates": null,
     "protein": null,
@@ -5600,9 +5600,9 @@
         "pMax": 760.217
       }
     ],
-    "updated": "2026-10-22T06:19:14.857+00:00",
+    "updated": "2026-12-16T01:48:23.279+00:00",
     "weight": null,
-    "restingHR": null,
+    "restingHR": 56,
     "hrv": null,
     "hrvSDNN": null,
     "menstrualPhase": null,
