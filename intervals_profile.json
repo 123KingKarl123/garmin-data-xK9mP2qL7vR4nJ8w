@@ -31,8 +31,8 @@
   "icu_last_seen": "2026-07-31T08:25:51.228+00:00",
   "status": "DORMANT",
   "status_updated": "2026-10-29T08:27:15.493+00:00",
-  "icu_resting_hr": 49,
-  "icu_weight": 93.019,
+  "icu_resting_hr": 51,
+  "icu_weight": 92.66,
   "icu_weight_sync": "NONE",
   "icu_activated": "2026-05-14T00:00:00.000+00:00",
   "icu_queue_pos": null,
@@ -537,7 +537,7 @@
         "type": "FFT_CURVES",
         "criticalPower": 323,
         "wPrime": 21060,
-        "pMax": 817,
+        "pMax": 707,
         "inputPointIndexes": [
           86,
           126
