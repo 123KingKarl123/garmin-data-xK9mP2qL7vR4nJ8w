@@ -31,7 +31,7 @@
   "icu_last_seen": "2026-07-31T08:25:51.228+00:00",
   "status": "DORMANT",
   "status_updated": "2026-10-29T08:27:15.493+00:00",
-  "icu_resting_hr": 50,
+  "icu_resting_hr": 55,
   "icu_weight": 94.029,
   "icu_weight_sync": "NONE",
   "icu_activated": "2026-05-14T00:00:00.000+00:00",
@@ -349,17 +349,7 @@
       "update_activity_name_from_workout": false,
       "created": "2026-05-14T09:33:29.831+00:00",
       "updated": "2026-05-20T07:29:53.580+00:00",
-      "mmp_model": {
-        "type": "FFT_CURVES",
-        "criticalPower": 181,
-        "wPrime": 9600,
-        "pMax": 817,
-        "inputPointIndexes": [
-          105,
-          114
-        ],
-        "ftp": 184
-      },
+      "mmp_model": null,
       "display": {
         "colorScheme": "SOLID",
         "lowIntensity": 50,
